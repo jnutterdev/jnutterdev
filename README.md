@@ -1,6 +1,6 @@
 # Hi, I'm John Nutter 👋
 
-Full stack developer based in Decatur, GA. My day-to-day leans frontend (React, HTML/CSS, TypeScript), but for my own projects I build content sites with **Astro**, deploy them to **Cloudflare**, and reach for **Python + Django** when something needs a real backend.
+Full stack developer based in Decatur, GA. My day-to-day leans frontend (React, HTML/CSS, TypeScript), but for my own projects I build content sites with **Astro**, deploy them to **Cloudflare**, and reach for **Python + Django** or **Ruby on Rails** when something needs a real backend.
 
 [![Website](https://img.shields.io/badge/jnutter.dev-1a1b26?style=flat&logo=astro&logoColor=bb9af7)](https://jnutter.dev)
 
