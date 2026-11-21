@@ -10,6 +10,7 @@ Full stack developer based in Decatur, GA. My day-to-day leans frontend (React, 
 
 ![Astro](https://img.shields.io/badge/Astro-1a1b26?logo=astro&logoColor=fff)
 ![React](https://img.shields.io/badge/React-1a1b26?logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-1a1b26?logo=nextdotjs&logoColor=fff)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1a1b26?logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1a1b26?logo=javascript&logoColor=F7DF1E)
 ![HTML5](https://img.shields.io/badge/HTML5-1a1b26?logo=html5&logoColor=E34F26)
@@ -23,6 +24,8 @@ Full stack developer based in Decatur, GA. My day-to-day leans frontend (React, 
 ![Hono](https://img.shields.io/badge/Hono-1a1b26?logo=hono&logoColor=E36002)
 ![Python](https://img.shields.io/badge/Python-1a1b26?logo=python&logoColor=3776AB)
 ![Django](https://img.shields.io/badge/Django-1a1b26?logo=django&logoColor=fff)
+![Ruby](https://img.shields.io/badge/Ruby-1a1b26?logo=ruby&logoColor=CC342D)
+![Rails](https://img.shields.io/badge/Rails-1a1b26?logo=rubyonrails&logoColor=D30001)
 
 **CMS & content**
 
@@ -38,6 +41,7 @@ Full stack developer based in Decatur, GA. My day-to-day leans frontend (React, 
 ![uv](https://img.shields.io/badge/uv-1a1b26?logo=uv&logoColor=DE5FE9)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1a1b26?logo=githubactions&logoColor=2088FF)
 ![Affinity](https://img.shields.io/badge/Affinity-1a1b26?logo=affinity&logoColor=fff)
+![Procreate](https://img.shields.io/badge/Procreate-1a1b26)
 ![Reaper](https://img.shields.io/badge/Reaper-1a1b26)
 ![Bitwig](https://img.shields.io/badge/Bitwig-1a1b26?logo=bitwig&logoColor=FF5A00)
 
@@ -48,11 +52,10 @@ Full stack developer based in Decatur, GA. My day-to-day leans frontend (React, 
 | [jnutter.dev](https://jnutter.dev) | My portfolio and dev site |
 | [longlostforgotten.com](https://longlostforgotten.com) | Ramblings, musings, and odds and ends, written since 2002 |
 | [terribledevice.com](https://terribledevice.com) | Cyberpunk and sci-fi pop culture blog |
-| [withonlyamap.com](https://withonlyamap.com) | Dark speculative fiction anthology zine |
+| [withonlyamap.com](https://withonlyamap.com) | Personal photo blog of pictures I've taken |
 | [wyrmwoodpalisades.com](https://wyrmwoodpalisades.com) | Coming soon |
 | [emberfallkeep.com](https://emberfallkeep.com) | Campaign management site for D&D: characters, maps, lore, session logs |
 | [bardsbnb.com](https://bardsbnb.com) | Bard's Boards and Books (coming soon) |
-| [reader.ashtephra.com](https://reader.ashtephra.com) | Personal RSS reader on Astro + Cloudflare Workers + D1 |
 
 ## 🎲 When I'm not coding
 
