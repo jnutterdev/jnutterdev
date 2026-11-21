@@ -4,6 +4,17 @@ Full stack developer based in Decatur, GA. My day-to-day leans frontend (React, 
 
 [![Website](https://img.shields.io/badge/jnutter.dev-1a1b26?style=flat&logo=astro&logoColor=bb9af7)](https://jnutter.dev)
 
+## 💼 Professional stack
+
+What I've shipped with on the job, including at ![Mailchimp](https://img.shields.io/badge/Mailchimp-1a1b26?logo=mailchimp&logoColor=FFE01B)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1b26?logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-1a1b26?logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-1a1b26?logo=react&logoColor=61DAFB)
+![PHP](https://img.shields.io/badge/PHP-1a1b26?logo=php&logoColor=777BB4)
+![MySQL](https://img.shields.io/badge/MySQL-1a1b26?logo=mysql&logoColor=4479A1)
+![Contentful](https://img.shields.io/badge/Contentful-1a1b26?logo=contentful&logoColor=2478CC)
+
 ## 🛠️ What I build with
 
 **Frontend**
@@ -21,6 +32,7 @@ Full stack developer based in Decatur, GA. My day-to-day leans frontend (React, 
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-1a1b26?logo=cloudflareworkers&logoColor=F38020)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-1a1b26?logo=cloudflarepages&logoColor=F38020)
 ![D1](https://img.shields.io/badge/D1-1a1b26?logo=cloudflare&logoColor=F38020)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1b26?logo=postgresql&logoColor=4169E1)
 ![Hono](https://img.shields.io/badge/Hono-1a1b26?logo=hono&logoColor=E36002)
 ![Python](https://img.shields.io/badge/Python-1a1b26?logo=python&logoColor=3776AB)
 ![Django](https://img.shields.io/badge/Django-1a1b26?logo=django&logoColor=fff)
